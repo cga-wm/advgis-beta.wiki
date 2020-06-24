@@ -1,5 +1,8 @@
 # PROGRAMMING RESOURCES
 
+## Markdown 
+* [Google Colaboratory Markdown Guide](https://colab.research.google.com/notebooks/markdown_guide.ipynb) - a reference for making markdown documents in Jupyter notebook style setting
+
 ## Python
 * [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/)
 * [The Hitchhiker's Guide to Python](https://python-guide.readthedocs.io/en/latest/)
