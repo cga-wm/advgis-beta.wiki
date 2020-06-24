@@ -7,6 +7,9 @@
 * [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/)
 * [The Hitchhiker's Guide to Python](https://python-guide.readthedocs.io/en/latest/)
 * [Basics of Python & arcpy](https://www.udemy.com/python-arcpy1/)
+* [Geoprocessing with Python; Ch. 2](https://livebook.manning.com/book/geoprocessing-with-python/chapter-2/1). Garrard, 2016.
+* [Creating a new Python toolbox](https://pro.arcgis.com/en/pro-app/arcpy/geoprocessing_and_python/creating-a-new-python-toolbox.htm)
+
 
 ## Javascript/Arcade
 * [Javascript Tutorial (Tutorialspoint)](https://www.tutorialspoint.com/javascript/index.htm)
