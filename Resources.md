@@ -11,6 +11,8 @@
 * [Geoprocessing with Python; Ch. 2](https://livebook.manning.com/book/geoprocessing-with-python/chapter-2/1). Garrard (2016).
 * [Creating a new Python toolbox](https://pro.arcgis.com/en/pro-app/arcpy/geoprocessing_and_python/creating-a-new-python-toolbox.htm)
 
+## API
+* [What is API? Ask Tom Scott (YouTube)](https://youtu.be/BxV14h0kFs0)
 
 ## Javascript/Arcade
 * [Javascript Tutorial (Tutorialspoint)](https://www.tutorialspoint.com/javascript/index.htm)
