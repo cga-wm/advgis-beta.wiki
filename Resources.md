@@ -7,7 +7,8 @@
 * [The Hitchhiker's Guide to Python](https://python-guide.readthedocs.io/en/latest/)
 * [Basics of Python & arcpy](https://www.udemy.com/python-arcpy1/)
 * [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/)
-* [Geoprocessing with Python; Ch. 2](https://livebook.manning.com/book/geoprocessing-with-python/chapter-2/1). Garrard, 2016.
+* [Python for ArcGIS](https://doi.org/10.1007/978-3-319-18398-5). Tateosian (2015).
+* [Geoprocessing with Python; Ch. 2](https://livebook.manning.com/book/geoprocessing-with-python/chapter-2/1). Garrard (2016).
 * [Creating a new Python toolbox](https://pro.arcgis.com/en/pro-app/arcpy/geoprocessing_and_python/creating-a-new-python-toolbox.htm)
 
 
