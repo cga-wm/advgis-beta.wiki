@@ -1,6 +1,11 @@
 # PROGRAMMING RESOURCES
 
+## Notebooks
+
+* [Getting Started With Notebooks (ArcGIS Online)](https://doc.arcgis.com/en/arcgis-online/get-started/components-of-the-notebook-editor.htm)
+
 ## Markdown 
+* [Basic writing and formatting (GitHub)](https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)
 * [Google Colaboratory Markdown Guide](https://colab.research.google.com/notebooks/markdown_guide.ipynb) - a reference for making markdown documents in Jupyter notebook style setting
 
 ## Python
